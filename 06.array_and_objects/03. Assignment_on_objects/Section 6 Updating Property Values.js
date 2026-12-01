@@ -40,7 +40,3 @@
 // };
 // student["age"] = "17";
 // console.log(student);
-
-
-
-//5. Write a small program that updates properties of an object based on user-defined new values.

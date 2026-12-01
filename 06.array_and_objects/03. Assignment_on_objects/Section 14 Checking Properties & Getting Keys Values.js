@@ -33,7 +33,15 @@
 
 //4. Write code that prints the value of a property only if it exists, otherwise prints “Not found”.
 
-Doubt
+let student = {
+    name : "Mohit",
+    age : 17
+}
+if (student.name) {
+    console.log("Found")
+} else {
+    console.log("Not found")
+};
 
 
 
