@@ -1,0 +1,1 @@
+// We need asynchronous programming in javascript because if a task takes too much time, it will not be a good user experience, so we can use asynchronous programming so that the other code run before.
